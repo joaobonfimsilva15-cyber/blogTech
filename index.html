@@ -23,16 +23,17 @@
         <button>👍<SPAN>0</SPAN></button>
         </div>
     </main>
+    </body>
 <script>
     const botao =document.querySelector("button");
 
-    botoes.forEach(function(botao)(
+    const botoes =document.querySelectorall("button")
+    botoes.forEach(function(botao){
         botao.addEventListener("click", botaoClicado);
         function botaoClicado(){
             let texto = botao.querySelector("span");
             texto.textContent++;
         }
-    ))
+    });
 </script>
-</body>
 </html>
