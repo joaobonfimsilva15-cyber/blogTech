@@ -20,16 +20,19 @@
             <p>class="artigo-autor"por:João</p>
             <p>boas-vindas ao meu blog! aqui vou compartilhar dicas de programação e curiosidades da área de tecnologia.</p>
         <button>❤️<SPAN>0</SPAN></button>
+        <button>👍<SPAN>0</SPAN></button>
         </div>
     </main>
 <script>
-    const botao =document.querySelector("button"
+    const botao =document.querySelector("button");
+
+    botoes.forEach(function(botao)(
         botao.addEventListener("click", botaoClicado);
         function botaoClicado(){
             let texto = botao.querySelector("span");
             texto.textContent++;
         }
-    )
+    ))
 </script>
 </body>
 </html>
