@@ -21,22 +21,28 @@
         <h2>meu primeiro post</h2>
         <p>class="artigo-autor"por:João</p>
         <p>boas-vindas ao meu blog! aqui vou compartilhar dicas de programação e curiosidades da área de tecnologia.</p>
-        <button>❤️<SPAN>0</SPAN></button>
-        <button>👍<SPAN>0</SPAN></button>
+         <button>❤️ <span>0</span></button>
+       <button>👍 <span>0</span></button>
     </div>
     <article>
     </main>
-    </body>
+</body>
 <script>
-    const botao =document.querySelector("button");
-
-    const botoes =document.querySelectorall("button")
+    const botao = document.querySelector("button");
+    
     botoes.forEach(function(botao){
-        botao.addEventListener("click", botaoClicado);
+    botao.addEventListener("click", botaoClicado);
         function botaoClicado(){
-            let texto = botao.querySelector("span");
+        let texto = botao.querySelector("span");
+
+        if (curtiu=== false){
             texto.textContent++;
-        }
-    });
+            curtiu = true;
+        } else {
+            texto.textContent--;
+            curtiu = false;
+            }
+        }    
+    });    
 </script>
 </html>
